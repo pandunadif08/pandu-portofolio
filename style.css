@@ -1,0 +1,122 @@
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+nav {
+    background: #1e293b;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+/* HOME */
+.home {
+    text-align: center;
+    padding: 90px 20px;
+    background: #e2e8f0;
+}
+
+.home h1 {
+    font-size: 35px;
+    color: #1e293b;
+}
+
+.home h3 {
+    color: #2563eb;
+    margin: 10px;
+}
+
+/* SECTIONS */
+section:not(.home) {
+    padding: 45px 10%;
+}
+
+section h2 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+/* PROJECTS */
+.project {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+/* DOCUMENTS */
+.document-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.document {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+.document h3 {
+    color: #1e293b;
+}
+
+.document p {
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+.document a {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.document a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .home h1 {
+        font-size: 27px;
+    }
+}
